@@ -1,0 +1,12 @@
+{
+  "name": "venice-eth",
+  "version": "0.1.0",
+  "description": "Query privacy-first AI models through Venice.ai for Ethereum development",
+  "type": "module",
+  "main": "venice.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["venice", "ai", "ethereum", "solidity", "privacy"],
+  "license": "MIT"
+}
